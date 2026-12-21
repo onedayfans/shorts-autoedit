@@ -1,0 +1,34 @@
+# 影片、音檔、模型、字型都不放進 repo（太大，而且多半有版權）
+*.mov
+*.mp4
+*.m4v
+*.mkv
+*.wav
+*.mp3
+*.aiff
+*.bin
+*.gguf
+fonts/*
+!fonts/README.md
+
+# 工作過程與成品
+work/
+out/
+*.partial.*
+.*.partial.*
+
+# 範例示範檔由 examples/make_demo.py 產生
+examples/demo/
+
+# 私人資料
+.env
+.DS_Store
+private/
+blocklist*.txt
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 你自己的專案（影片、字幕表、逐字稿）
+projects/

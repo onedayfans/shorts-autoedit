@@ -1,0 +1,5 @@
+#!/bin/sh
+# 用法：./aedit <指令> ...   （等同 python3 -m autoedit）
+# 想指定別的 Python（例如裝了套件的虛擬環境）：PYTHON=/path/to/python ./aedit ...
+DIR="$(cd "$(dirname "$0")" && pwd)"
+PYTHONPATH="$DIR${PYTHONPATH:+:$PYTHONPATH}" exec "${PYTHON:-python3}" -m autoedit "$@"
